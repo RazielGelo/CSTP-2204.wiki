@@ -1,8 +1,8 @@
 # WHAT are we developing?
 
-## Explain the goal aof the product in one sentence or paragraph
+## Explain the goal of the product in one sentence or paragraph
 
-ANSWER
+The goal of this product is to provide companionship and service to people who require such services
 
 ## Who are the users of the product
 
