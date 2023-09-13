@@ -38,7 +38,7 @@ Features
 
 * Mapbox
 * In-person meetup
-* Service monetization
+* Payment
 * Accepting / Declining Companions
 
 Wireframes
