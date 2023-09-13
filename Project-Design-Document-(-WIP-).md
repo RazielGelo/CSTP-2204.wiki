@@ -24,8 +24,8 @@ The current design is a design that we came up that is easier to navigate, easie
 
 # Open Questions
 
-Topics needing clarification - None so far
-Topics needing a decision - what language stack to use for this project
+* Topics needing clarification - None so far
+* Topics needing a decision - what language stack to use for this project
 
 # Project Risks
 
