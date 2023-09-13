@@ -2,7 +2,7 @@
 
 ## Explain the goal of the product in one sentence or paragraph
 
-The goal of this product is to provide companionship and service to people who require such services
+The goal of this product is to provide a platform where people could request companionship and service to people who need such services
 
 ## Who are the users of the product
 
