@@ -18,7 +18,8 @@ scenarios we want to enable in the future is where we as the platform get a smal
 
 ### What is the current design
 
-The current design is a design that we came up that is easier to navigate, 
+The current design is a design that we came up that is easier to navigate, easier to navigate, and easier to see
+
 #### What other (alternative) designs were considered
 
 # Open Questions
