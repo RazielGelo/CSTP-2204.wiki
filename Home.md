@@ -8,7 +8,5 @@ Angelo Guerra
 
 Michael Chua
 
-Inigo Rosada
-
 
 
