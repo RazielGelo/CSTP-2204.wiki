@@ -2,25 +2,27 @@
 
 ### What is the problem we are solving 
 
-The problem we are trying to solve is that there is no platform yet where people can get in person services and companionship not including nursing home and such.
+The problem we are trying to solve is that there is no platform yet where people can request for in person help and find local requests that can be easily fulfilled.
 
 # Requirements
 
 ### What requirements do we deliver in the first release
 
-The requirements we are going to deliver in the first release are our MVP (Minimum Viable Product)
+The requirements we are going to deliver in the first release are the basic functionalities of our web app, fully functioning front-end and backend and a well designed website that is not claustrophobic to look at when using a device.
 
 ### Which scenarios do we want to enable in the future
 
-scenarios we want to enable in the future is where we as the platform get a small cut in their payment. i.e 2% of the payment goes to the us for the improvement of the web app. Another scenario we want to enable is a "Membership" where verified members would get extra perks and get unlimited requests.
+scenarios we want to enable in the future is where we as the platform get a small percent in the requester's payment. i.e 2% of the payment goes to the us for the improvement of the web app. Another scenario we want to enable is a "Membership" where verified members would get extra perks and get unlimited requests.
 
 # Design Choices
 
 ### What is the current design
 
-The current design is a design that we came up that is easier to navigate, easier to navigate, and easier to see
+The current design is a design that we came up that is a design that is easy to navigate through the web app, not claustrophobic to the device that is being used and is appeasing to the eyes.
 
 #### What other (alternative) designs were considered
+
+An alternative design that we have considered is a minimalist type of design where the buttons are blended well with the background, not hard to see but the complete opposite.
 
 # Open Questions
 
