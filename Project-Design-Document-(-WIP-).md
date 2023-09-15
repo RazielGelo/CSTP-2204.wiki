@@ -26,12 +26,12 @@ An alternative design that we have considered is a minimalist type of design whe
 
 # Open Questions
 
-* Topics needing clarification - None so far
-* Topics needing a decision - what language stack to use for this project
+* Topics needing clarification - None
+* Topics needing a decision - what language stack we are going to use for this project, design finalization, 
 
 # Project Risks
 
-The areas of uncertainty when it comes to our project is people using the web app, people creating dummy accounts for heinous things, validity of the user that made that request.
+The areas of uncertainty when it comes to our project is people using the web app, people creating dummy accounts for dubious activities, validity of the user that made that request, payment problems, verification of request.
 
 # Project Plan
 
