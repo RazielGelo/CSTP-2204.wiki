@@ -17,9 +17,9 @@ The problem our product is trying to solve is that there is no platform where pe
 Webapps that are similar to our's is FIVERR. Their features include: 
 
 * Normal Fiverr - Free subscription, all Fiverr Freelancer, and payment limited to Credit Card and Paypal
-* Fiverr Enterprise - allows you to work with a team instead of one
-* Fiverr Certified - become a certified member of Fiverr
 * Fiverr Pro - gives you access to more services from Fiverr i.e ( Team Collaboration Tools, wider selection of payment methods, business success manager and project management services)
+* Fiverr Certified - become a certified member of Fiverr
+* Fiverr Enterprise - allows you to work with a team instead of one
 
 ## Assumptions
 
