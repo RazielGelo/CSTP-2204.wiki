@@ -2,7 +2,7 @@
 
 ### What is the problem we are solving 
 
-The problem we are trying to solve is that there is no platform yet where people can request for in person help and find local requests that can be easily fulfilled.
+The problem we are trying to solve is that there is no platform yet where people could make a local request for in person help and find local requests that can be easily fulfilled.
 
 # Requirements
 
