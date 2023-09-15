@@ -36,6 +36,9 @@ The areas of uncertainty when it comes to our project is people using the web ap
 # Project Plan
 
 ### What are the sources needed
+
 The sources that will be needed for the completion of the project are as follows: Google, Docs for each language stack we will be going to use for the project, and chatGPT.
+
 ### How long will it take
-This project will roughly take 11-12 weeks
+
+This project will roughly take 11-12 weeks. The first few weeks would be dedicated to finalizing the design and starting to code the back-end and front-end of the web app. Around 3-4 weeks would be the first testing phase of the web app where we test what functionalities were coded up until that point in  the process, debug it then continue on with the coding, then we rinse and repeat the process every 3-4 weeks until the end of the semester.
